@@ -1,11 +1,7 @@
 {
   "schema": 1,
-  "sdk": "1.2",
+  "sdk": "1.7",
   "kind": "effect",
   "description": "Grainfield",
-  "identity": {
-    "effect": 8,
-    "page": 21
-  },
   "dryParameter": "dry"
 }

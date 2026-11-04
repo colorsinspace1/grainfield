@@ -95,6 +95,16 @@
   "presets": {},
   "resources": {
     "bufferBytes": 262144,
-    "transport": 1
-  }
+    "transport": 1,
+    "display": {
+      "stateBytes": 176,
+      "stateAlignment": 4,
+      "paths": 4,
+      "points": 64,
+      "nodes": 106,
+      "texts": 17,
+      "palette": 11
+    }
+  },
+  "press": "page"
 }

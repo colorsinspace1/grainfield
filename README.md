@@ -25,26 +25,23 @@ turns to shimmer, and a freeze that can scan through what it holds.
   frozen sound, centred on Time: from a narrow drift every 20 s to the whole
   sound every 2 s.
 
-## Page 2 needs an SDK patch
+## Its own screen
 
-The OP–XY's send page shows four knobs. **Page 2 (hold encoder 1 and turn)**
-and the correct **Dry on send bus 2** come from changes to the Open-XY SDK
-itself, published separately as `open-xy-send-effect-page2.patch`. With the
-unpatched SDK, Grainfield builds and plays, but only Page 1's knobs are
-reachable by hand and Dry is reversed on bus 2.
+Grainfield draws its own page on the send track (Open-XY SDK 0.0.5 or later):
+the recording as a waveform with the grains' start and end points over it,
+each grain's envelope as it plays, and the frozen state. Press any encoder to
+switch between page 1 and page 2.
 
 ## Build
 
-With the Open-XY SDK 0.0.2 (plus the patch for Page 2), on OP–XY OS 1.2.1:
+With the Open-XY SDK 0.0.5 or later, on OP–XY OS 1.2.1:
 
 ```sh
 python sdk.py test --machine path/to/grainfield
-python sdk.py kit --personal --stock-os <your stock os.ldr> --collection <catalog collection> --machine path/to/grainfield --out <folder>
 ```
 
-An effects-only build needs at least one synth beside it (the SDK's
-`catalog fetch` supplies the published ones). Firmware is always built from
-your own OP–XY's OS; no OS is distributed here.
+Then build a kit or firmware with it as the SDK's docs describe. Firmware is
+always built from your own OP–XY's OS; no OS is distributed here.
 
 ## Notes
 
